@@ -1,0 +1,6 @@
+LODデータの配備、HTML/Turtleデータの生成のための開発環境を整備する際には、最初にスクリプト実行のためのライブラリ等のインストールが必要となる。
+参考までに、以下に必要なライブラリ類を示す（Ubuntu上のパッケージを指定）。
+
+```bash
+apt-get install ruby ruby-dev libxml2-dev libz-dev gcc 
+```
