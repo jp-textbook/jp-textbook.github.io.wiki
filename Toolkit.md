@@ -89,3 +89,13 @@ Turtleを書いた列を最初の行から最後の行まで指定してコピ�
 文字コードは「UTF-8」に指定して、拡張子は「.ttl」で保存します。もし、「UTF-8」と「UTF-8N」があった場合は、「UTF-8N」を選びます。
 
 ![テキストエディタの画面（保存しているところ）](https://user-images.githubusercontent.com/1328499/43993276-af51364e-9dc5-11e8-9664-80d01ec2f239.png)
+
+これで出来上がり！
+
+## 参考: 教科書LODで使っているテキストエディタ
+
+教科書LODで使っているテキストエディタは、以下の通りです。
+
+* Windows:[Terapad](https://tera-net.com/library/tpad.html)
+* Mac:[CotEditor](https://coteditor.com/)
+
