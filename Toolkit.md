@@ -105,6 +105,14 @@ Turtleを書いた列を最初の行から最後の行まで指定してコピ�
 * Windows:[Terapad](https://tera-net.com/library/tpad.html)
 * Mac:[CotEditor](https://coteditor.com/)
 
+## 参考：Google Spreadsheet + Google Docsを代わりに使用可
+
+教科書LODでは使っていませんが、
+
+* MS Excelの代わりに、Google Spreadsheet
+* MS Wordの代わりに、Google Docs
+
+でも良さそうです。
 
 ***
 &copy; 2017-2018 [教科書LODプロジェクト](https://w3id.org/jp-textbook/about)
