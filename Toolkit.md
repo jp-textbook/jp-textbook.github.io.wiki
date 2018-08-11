@@ -79,3 +79,7 @@ Turtleを書いた列を最初の行から最後の行まで指定してコピ�
 ## Wordに貼り付けたデータを全選択し、コピーします。
 
 ![Wordの画面(全部をコピーしたところ)](https://user-images.githubusercontent.com/1328499/43993205-d723ee42-9dc4-11e8-973f-5aed6888721a.png)
+
+## テキストエディタに貼り付けます。
+
+![テキストエディタの画面（貼り付けたところ）](https://user-images.githubusercontent.com/1328499/43993239-44cb23c0-9dc5-11e8-9bff-9713fbaf7a60.png)
