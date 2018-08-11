@@ -61,3 +61,12 @@ A列は日本語の名称、B列は名称のふりがな表記、C列は英語�
 "&"  owl:sameAs <http://ja.dbpedia.org/resource/"&A2&">."
 ```
 空白や改行もそのまま出力されます。また、「"」（ダブルコーテーション）を出力したい場合は、「""」と2つ書きます。
+
+## Turtleの列をコピーします。
+
+Turtleを書いた列を最初の行から最後の行まで指定してコピーします。
+
+![Excelの画面（Turtleの列をコピーしたところ）](https://user-images.githubusercontent.com/1328499/43993112-aca9ad60-9dc3-11e8-8247-239106e96667.png)
+
+
+
