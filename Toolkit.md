@@ -83,3 +83,9 @@ Turtleを書いた列を最初の行から最後の行まで指定してコピ�
 ## テキストエディタに貼り付けます。
 
 ![テキストエディタの画面（貼り付けたところ）](https://user-images.githubusercontent.com/1328499/43993239-44cb23c0-9dc5-11e8-9bff-9713fbaf7a60.png)
+
+## 保存します（文字コード：UTF-8）。
+
+文字コードは「UTF-8」に指定して、拡張子は「.ttl」で保存します。もし、「UTF-8」と「UTF-8N」があった場合は、「UTF-8N」を選びます。
+
+![テキストエディタの画面（保存しているところ）](https://user-images.githubusercontent.com/1328499/43993276-af51364e-9dc5-11e8-9664-80d01ec2f239.png)
