@@ -1,3 +1,5 @@
+[![CC BY 4.0](https://i.creativecommons.org/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/deed.ja)この文書は クリエイティブ・コモンズ 表示 4.0 ライセンスの下に提供されています。
+
 # Poorman’s Linked Data Toolkit
 
 Turtle形式のRDFデータを、MS Excel、MS Word、テキストエディタのみで作成する方法です。教科書LODのほとんどのリソースはこの方法を使って作成しています。ここでは、そのやり方を紹介します。
@@ -105,5 +107,4 @@ Turtleを書いた列を最初の行から最後の行まで指定してコピ�
 
 
 ***
-
 &copy; 2017-2018 [教科書LODプロジェクト](https://w3id.org/jp-textbook/about)
