@@ -103,3 +103,7 @@ Turtleを書いた列を最初の行から最後の行まで指定してコピ�
 * Windows:[Terapad](https://tera-net.com/library/tpad.html)
 * Mac:[CotEditor](https://coteditor.com/)
 
+
+***
+
+&copy; 2017-2018 [教科書LODプロジェクト](https://w3id.org/jp-textbook/about)
