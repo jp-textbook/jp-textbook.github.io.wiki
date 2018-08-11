@@ -32,7 +32,7 @@ Turtle形式のRDFデータを、MS Excel、MS Word、テキストエディタ�
 
 ![Excel（1行1レコードのデータ）の画面](https://user-images.githubusercontent.com/1328499/43992838-87d7ac98-9dbf-11e8-92ed-13e05ff0c27b.png)
 
-1行目は、「小学校」の情報が入力されており、2行目は「中学校」、3行目は「高等学校」の情報が入力されています。
+データ例：[school-20180713.xlsx](https://github.com/jp-textbook/jp-textbook.github.io/files/2280351/school-20180713.xlsx)では、1行目は、「小学校」の情報が入力されており、2行目は「中学校」、3行目は「高等学校」の情報が入力されています。
 このように、1行に1レコードを入力します。
 A列は日本語の名称、B列は名称のふりがな表記、C列は英語名称を入力しています。
 
