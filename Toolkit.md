@@ -34,4 +34,32 @@ Turtle形式のRDFデータを、MS Excel、MS Word、テキストエディタ�
 
 1行目は、「小学校」の情報が入力されており、2行目は「中学校」、3行目は「高等学校」の情報が入力されています。
 このように、1行に1レコードを入力します。
-1列目は日本語の名称、2列目は名称のふりがな表記、3列目は英語名称を入力しています。
+A列は日本語の名称、B列は名称のふりがな表記、C列は英語名称を入力しています。
+
+## Turtleの列を作成します。
+
+セル参照と文字列連結関数の「&」を使ってTurtleを生成する列を作成します。
+例では、D列にTurtleの列となっています。
+
+![Excel（Turtle列）の画面](https://user-images.githubusercontent.com/1328499/43992908-85642b34-9dc0-11e8-98ca-0afa57ca58da.png)
+
+まず、1行目には@prefixを書いておきます。
+
+```turtle
+@prefix schema: <http://schema.org/>.
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+```
+
+2行目以降では、セルの値（A2など）を &でつなげて作成します。
+（注意：「"」を出力したい場合は、「""」と2つ書きます。）
+
+```turtle
+= "<https://w3id.org/jp-textbook/school/"&A2&"> a <https://w3id.org/jp-textbook/School>;
+"&"  schema:name """&A2&"""@ja;
+"&"  schema:name """&B2&"""@ja-Hira;
+"&"  schema:name """&C2&"""@en;
+"&"  owl:sameAs <http://ja.dbpedia.org/resource/"&A2&">."
+```
+
+
+
