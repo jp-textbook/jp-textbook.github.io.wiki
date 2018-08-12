@@ -30,7 +30,9 @@ RDFリソースレベルで100トリプル以上の変更がある場合、メ�
   <jp-textbook:catalogue/中学校/2017 ...
   <jp-textbook:catalogue/高等学校/2017
 ```
+## Poorman’s Linked Data Toolkit
 
+* [[Poorman’s Linked Data Toolkit|Toolkit]]
 ## 開発環境
 
 * [[Setup]]
