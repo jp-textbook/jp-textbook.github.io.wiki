@@ -54,7 +54,7 @@ A列は日本語の名称、B列は名称のふりがな表記、C列は英語�
 なお、Excelでは「@」から始まるセルはエラーになることがあるので、先頭に「'」（シングルクオート）を入れておくとよいです。
 
 ```turtle
-@prefix schema: <http://schema.org/>.
+'@prefix schema: <http://schema.org/>.
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 ```
 
