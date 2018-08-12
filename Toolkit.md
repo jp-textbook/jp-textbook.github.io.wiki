@@ -87,6 +87,13 @@ Turtleを書いた列を最初の行から最後の行まで指定してコピ�
 
 ![テキストエディタの画面（貼り付けたところ）](https://user-images.githubusercontent.com/1328499/43993239-44cb23c0-9dc5-11e8-9bff-9713fbaf7a60.png)
 
+### 参考: 教科書LODで使っているテキストエディタ
+
+テキストエディタは、文字コードにUTF-8が扱えるものにします。教科書LODで使っているテキストエディタは、以下の通りです。どちらも無料で使えます。
+
+* Windows:[Terapad](https://tera-net.com/library/tpad.html)
+* Mac:[CotEditor](https://coteditor.com/)
+
 ## 9. 保存（文字コード：UTF-8、拡張子：.ttl）
 
 文字コードは「UTF-8」に指定して、拡張子は「.ttl」で保存します。もし、「UTF-8」と「UTF-8N」があった場合は、「UTF-8N」を選びます。
@@ -98,13 +105,6 @@ Turtleを書いた列を最初の行から最後の行まで指定してコピ�
 ## 参考： 正しいTurtleかどうか確かめる方法
 
 [RDFグラフの視覚化 Turtle, Microdata, JSON-LD, RDF/XML, TriG](https://www.kanzaki.com/works/2009/pub/graph-draw)に、作成したTurtleファイルの内容をコピー＆ペーストして、「グラフ描画/Draw」ボタンをクリックしてみて、RDFの図が表示されたら、正しいTurtleが書けていることがわかります。正しくない場合は、エラーが表示され、図が表示されません。
-
-## 参考: 教科書LODで使っているテキストエディタ
-
-教科書LODで使っているテキストエディタは、以下の通りです。
-
-* Windows:[Terapad](https://tera-net.com/library/tpad.html)
-* Mac:[CotEditor](https://coteditor.com/)
 
 ## 参考：Google Spreadsheet + Google Docsを代わりに使用可
 
