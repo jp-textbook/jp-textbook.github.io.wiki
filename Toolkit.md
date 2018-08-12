@@ -3,7 +3,7 @@
 # Poorman’s Linked Data Toolkit / お手軽にLinked Dataを作ろう!
 
 本ページでは、Turtle形式のRDFデータを、MS Excel、MS Word、テキストエディタのみで作成する方法を紹介します。
-教科書LODの多くのリソースはこの方法を使って作成してきました。
+教科書LOD（[https://w3id.org/jp-textbook/](https://w3id.org/jp-textbook/)）の多くのリソースはこの方法を使って作成してきました。
 普段よく使っているツール（MS Excel、MS Word、テキストエディタ）を使って、お手軽・お安くできることから、「Poorman’s Linked Data Toolkit」と呼んでいます。ここでは、そのやり方を紹介します。
 
 ## 1. 基本的な作成の流れ
