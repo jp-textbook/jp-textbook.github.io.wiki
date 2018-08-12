@@ -2,7 +2,7 @@
 
 # Poorman’s Linked Data Toolkit
 
-Turtle形式のRDFデータを、MS Excel、MS Word、テキストエディタのみで作成する方法です。教科書LODのほとんどのリソースはこの方法を使って作成しています。お手軽・お安くできることから、「Poorman’s Linked Data Toolkit」と呼んでいます。ここでは、そのやり方を紹介します。
+Turtle形式のRDFデータを、MS Excel、MS Word、テキストエディタのみで作成する方法です。教科書LODのほとんどのリソースはこの方法を使って作成しています。普段よく使っているツール（MS Excel、MS Word、テキストエディタ）を使って、お手軽・お安くできることから、「Poorman’s Linked Data Toolkit」と呼んでいます。ここでは、そのやり方を紹介します。
 
 ## 1. 基本的な作成の流れ
 
