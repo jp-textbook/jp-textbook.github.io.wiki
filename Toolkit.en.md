@@ -1,4 +1,7 @@
-[![CC BY 4.0](https://i.creativecommons.org/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/deed.ja)This document is provided under [Creative Commons Attribution 4.0 License](https://creativecommons.org/licenses/by/4.0/deed).
+<div align="right">この文書は[[日本語による説明文書|Toolkit]]の英訳版です。</div>
+
+[![CC BY 4.0](https://i.creativecommons.org/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/deed.ja)
+This document is provided under [Creative Commons Attribution 4.0 License](https://creativecommons.org/licenses/by/4.0/deed).
 
 # Poorman’s Linked Data Toolkit / Let's make Linked Data easily!
 
