@@ -1,3 +1,4 @@
+<div align="right">This document is the English translated version of [[the Japanese document|Toolkit]].</div>
 <div align="right">この文書は[[日本語による説明文書|Toolkit]]の英訳版です。</div>
 
 [![CC BY 4.0](https://i.creativecommons.org/l/by/4.0/88x31.png)](https://creativecommons.org/licenses/by/4.0/deed.ja)
