@@ -4,5 +4,10 @@ LODデータの配備、HTML/Turtleデータの生成のための開発環境を
 ```bash
 sudo apt-get install ruby ruby-dev libxml2-dev raptor2-utils libz-dev gcc make
 sudo gem install bundler
+```
+
+また、本リポジトリを取得後に、当該ディレクトリで下記コマンドを実行するとRuby関連ライブラリを準備することが可能です。
+
+```bash
 bundle update
 ```
