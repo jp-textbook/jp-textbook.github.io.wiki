@@ -32,6 +32,15 @@ RDFリソースレベルで1割以上のトリプルに影響をおよぼす変�
   <jp-textbook:catalogue/中学校/2017 ...
   <jp-textbook:catalogue/高等学校/2017
 ```
+
+### ISBNとその他識別子との関連付け
+
+基本的にはISBNデータは教科書研究センターから新しいデータを取得した際にだけ関連付けを行う。
+あらかじめ下記ページから、それぞれのデータをダウンロードしてきて、作業フォルダに置き、<code>textbook-rc.rb</code>スクリプトを実行する。
+
+* [NACSIS-CATオープンデータ](https://www.nii.ac.jp/CAT-ILL/about/infocat/od/)からダウンロードし、<code>books.rdf</code>ファイルを展開する。
+* [NDL書誌IDリスト](http://www.ndl.go.jp/jp/dlib/standards/opendataset/#ids)からダウンロードし、<code>IDLists_1_2.tsv</code>, <code>IDLists_2_2.tsv</code>ファイル等として展開する。
+
 ## Poorman’s Linked Data Toolkit
 
 * [[Poorman’s Linked Data Toolkit|Toolkit]]
