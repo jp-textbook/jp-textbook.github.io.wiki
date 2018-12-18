@@ -47,3 +47,17 @@ RDFリソースレベルで1割以上のトリプルに影響をおよぼす変�
 ## 開発環境
 
 * [[Setup]]
+
+## Aboutドキュメントページの更新手順
+
+About（プロジェクトについて）のドキュメントページの内容は、以下の3ファイルの内容をもとに自動更新される。
+
+- template/about.html.erb
+- template/about.html.en.erb
+- shape-YYYYMMDD.ttl
+
+変更内容に応じて、各ファイルを更新したうえで、以下のスクリプトを実行すると、<code>about.html</code>, <code>en/about.html</code> が自動生成される。
+
+```bash
+$ ./schema.rb
+```
