@@ -12,7 +12,7 @@ We call this method as "Poorman's Linked Data Toolkit", because the method deplo
 
 ## 1. Basic procedures
 
-The basic procedures of the method is as follows:
+The basic procedures of the method are as follows:
 
 * Make an Excel sheet where each row corresponds to a target record. In the RDF context, we assume one record represents one resource.
 * Add a column for Turtle format in an Excel sheet, and make its value with a combination of functions with concatenation operators (&) and references to other cells.
