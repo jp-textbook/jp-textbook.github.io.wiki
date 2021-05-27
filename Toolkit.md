@@ -26,7 +26,7 @@
 
 ```turtle
 @prefix schema: <http://schema.org/>.
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#>.
 <https://w3id.org/jp-textbook/school/小学校> a <https://w3id.org/jp-textbook/School>;
   schema:name "小学校"@ja;
   schema:name "しょうがっこう"@ja-Hira;
