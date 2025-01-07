@@ -30,7 +30,7 @@ SPARQLエンドポイントは以下のURLからアクセスできます（試�
 この例は、file.json ファイルをTSVとして標準出力するものです。
 
 ```ruby
-ruby -rjson -e 'd=JSON.load(ARGF);d["results"]["bindings"].each do |e| puts [ e["s"]["value"], e["textbook"]["value"], e["page"]["value"], e["unit1"]["value"], e["unit2"]["value"], e["unit3"]["value"], e["unit4"]["value"]].join("\t");end' file.json
+ruby -rjson -e 'd=JSON.load(ARGF);d["results"]["bindings"].each do |e| puts [ e["s"]["value"], e["textbook"]["value"], e["page"]["value"], e["title"]["value"], e["unit1"] ? e["unit1"]["value"] : "", e["unit2"] ? e["unit2"]["value"] : "", e["unit3"] ? e["unit3"]["value"] : "", e["unit4"] ? e["unit4"]["value"] : "" ].join("\t");end' file.json
 ```
 
 ### このrubyを実行したときのSPARQLの例
