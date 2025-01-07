@@ -33,7 +33,7 @@ ruby -rjson -e 'd=JSON.load(ARGF);d["results"]["bindings"].each do |e| puts [ e[
 
 ### このrubyを実行したときのSPARQLの例
 
-（注：SPARQL文中に # 合は、 %23 に置換すること）
+（注：SPARQL文中に # がある場合は、 %23 に置換すること）
 
 ```ttl
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
