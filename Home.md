@@ -41,9 +41,6 @@ RDFリソースレベルで1割以上のトリプルに影響をおよぼす変�
 * [NACSIS-CATオープンデータ](https://www.nii.ac.jp/CAT-ILL/about/infocat/od/)からダウンロードし、<code>books.rdf</code>ファイルを展開する。
 * [NDL書誌IDリスト](http://www.ndl.go.jp/jp/dlib/standards/opendataset/#ids)からダウンロードし、<code>IDLists_1_2.tsv</code>, <code>IDLists_2_2.tsv</code>ファイル等として展開する。
 
-## Poorman’s Linked Data Toolkit
-
-* [[Poorman’s Linked Data Toolkit|Toolkit]]
 ## 開発環境
 
 * [[Setup]]
@@ -61,3 +58,8 @@ About（プロジェクトについて）のドキュメントページの内容
 ```bash
 $ ./schema.rb
 ```
+
+## その他ドキュメント
+
+* [[Poorman’s Linked Data Toolkit|Toolkit]]
+* [[試験公開中のSPARQLエンドポイントの使い方|SPARQL]]
