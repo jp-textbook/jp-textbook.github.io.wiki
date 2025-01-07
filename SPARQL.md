@@ -14,12 +14,10 @@ SPARQLエンドポイントは以下のURLからアクセスできます（試�
 
 1. SPARQLエンドポイントのリンクをたどります。
 2. 「Endpoint URL」をクリックします。
-3. ポップアップウインドウが出てくるので、そこに表示されるURLをコピーします。
-4. https://dydra.com/masao/jp-textbook/sparql
+3. ポップアップウインドウが出てくるので、そこに表示されるURLをコピーします。( https://dydra.com/masao/jp-textbook/sparql )
 5. そのURLをウェブブラウザにペーストします。
-6. そのURLの後ろに ?query= を入力します。
-7. 実行したいSPARQL文をその後ろにペーストしEnterキーを押します。
-8. 注：SPARQL文中に # がある場合は、 %23 に置換したもの
+6. そのURLの後ろに ?query= を入力します( https://dydra.com/masao/jp-textbook/sparql?query= )。
+7. 実行したいSPARQL文(注：SPARQL文中に # がある場合は、 %23 に置換したもの)をその後ろにペーストしEnterキーを押します。
 9. すると、json でデータが表示されます。
 10. ブラウザ上で右クリックして「名前を付けて保存」としてファイルとして保存します。
 
@@ -48,7 +46,7 @@ SELECT * WHERE {
 ?s textbook:authorizedYear "2023"^^<http://www.w3.org/2001/XMLSchema#gYear>.
 ?s schema:name ?title.
 ?s schema:workExample/schema:isPartOf ?textbook .
- optional { ?s schema:workExample/schema:pagination ?page } .
+?s schema:workExample/schema:pagination ?page .
  optional { ?s textbook:unit1 ?unit1 }.
  optional { ?s textbook:unit2 ?unit2 }.
  optional { ?s textbook:unit3 ?unit3 }.
