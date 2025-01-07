@@ -47,7 +47,6 @@ SELECT * WHERE {
 ?s schema:name ?title.
 ?s schema:workExample/schema:isPartOf ?textbook .
 ?s schema:workExample/schema:pagination ?page .
-?s <http://purl.org/linked-data/cube#order> ?order .
  optional { ?s textbook:unit1 ?unit1 }.
  optional { ?s textbook:unit2 ?unit2 }.
  optional { ?s textbook:unit3 ?unit3 }.
