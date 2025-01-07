@@ -48,7 +48,7 @@ SELECT * WHERE {
 ?s textbook:authorizedYear "2023"^^<http://www.w3.org/2001/XMLSchema#gYear>.
 ?s schema:name ?title.
 ?s schema:workExample/schema:isPartOf ?textbook .
-?s schema:workExample/schema:pagination ?page .
+ optional { ?s schema:workExample/schema:pagination ?page } .
  optional { ?s textbook:unit1 ?unit1 }.
  optional { ?s textbook:unit2 ?unit2 }.
  optional { ?s textbook:unit3 ?unit3 }.
