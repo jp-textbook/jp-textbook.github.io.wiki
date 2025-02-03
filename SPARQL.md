@@ -103,3 +103,166 @@ SELECT * WHERE {
      "textbook": {"type":"uri", "value":"https://w3id.org/jp-textbook/小学校/2023/保健/310"},
      "title": {"type":"literal", "value":"スマートフォンなどの使い方と生活のリズム"} } ] } }
 ```
+
+## クエリ例
+
+### 教科書のタイトル数を抽出する
+
+```sparql
+select count(*) where { 
+?s a <https://w3id.org/jp-textbook/Textbook>
+} 
+```
+
+### 教科書の対応学年のように複数プロパティに分かれているものをカンマ区切りでまとめて抽出する
+
+```sparql
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX textbook: <https://w3id.org/jp-textbook/>
+PREFIX schema: <http://schema.org/>
+select *
+where {
+  {
+  SELECT ?s (GROUP_CONCAT(?grade; SEPARATOR=", ") AS ?grades)
+  WHERE {
+  ?s a textbook:Textbook .
+  ?s textbook:grade ?grade .
+  } GROUP BY ?s
+  }
+?s schema:publisher ?publisher .
+?s schema:name ?title .
+?s textbook:subject ?subject .
+} LIMIT 10
+```
+
+
+### 特定検定年(2023)の特定学校種別(小学校)の教科書単元（大単元、小単元、中単元）を抽出する
+
+```sparql
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX textbook: <https://w3id.org/jp-textbook/>
+PREFIX schema: <http://schema.org/>
+
+SELECT * WHERE {
+?s a textbook:TeachingUnit.
+?s textbook:school textbook:school\/小学校.
+?s textbook:authorizedYear "2023"^^<http://www.w3.org/2001/XMLSchema#gYear>.
+?s schema:name ?title.
+?s schema:workExample/schema:isPartOf ?textbook .
+?s schema:workExample/schema:pagination ?page .
+ optional { ?s textbook:unit1 ?unit1 }.
+ optional { ?s textbook:unit2 ?unit2 }.
+ optional { ?s textbook:unit3 ?unit3 }.
+ optional { ?s textbook:unit4 ?unit4 }.
+} LIMIT 10
+```
+
+### 教科書と編修趣意書とで対応する教科（または種目）が異なるものを抽出する
+
+種目編：
+```sparql
+PREFIX t: <https://w3id.org/jp-textbook/>
+select ?subject ?csubject ?s ?c where {
+?s a t:Textbook.
+?s t:school t:school\/小学校.
+?s t:subject ?subject.
+?c a t:CompilingProspectus.
+?c t:textbook ?s.
+?c t:subject ?csubject.
+filter (?csubject != ?subject)
+}
+```
+
+教科編：
+```Sparql
+PREFIX t: <https://w3id.org/jp-textbook/>
+select ?subject ?csubject ?s ?c where {
+?s a t:Textbook.
+?s t:subjectArea ?subject.
+?c a t:CompilingProspectus.
+?c t:textbook ?s.
+?c t:subjectArea ?csubject.
+filter (?csubject != ?subject)
+}
+```
+
+### 教科書とその教科書の編修趣意書の指導要領対照表のPDFページを抽出する
+
+```sparql
+PREFIX textbook: <https://w3id.org/jp-textbook/>
+PREFIX schema: <http://schema.org/>
+select ?t ?url ?page where { 
+?t a textbook:Textbook.
+?c textbook:textbook ?t.
+?c schema:hasPart ?chap.
+?chap textbook:chapterType textbook:CPMappingACTable.
+?chap schema:pagination ?page.
+?c schema:url ?url.
+} limit 10
+```
+
+### 教科書記号と編修趣意書の科目名での異なりを見つける
+
+（教科書記号に「基」が含まれるのに、編修趣意書の種目名に「基礎」が含まれないもの）
+```sparql
+PREFIX t: <https://w3id.org/jp-textbook/>
+PREFIX nier: <http://dl.nier.go.jp/library/vocab/>
+select ?item ?s where {
+?s a t:Textbook.
+?s t:curriculum <https://w3id.org/jp-textbook/curriculum/高等学校/2022>.
+?s t:item/nier:recordID ?item.
+?s t:textbookSymbol ?symbol.
+filter strends(?symbol, "基").
+MINUS {
+?s t:subject ?subject.
+filter contains(str(?subject), "基礎").
+}
+}
+```
+
+
+### 教科書と編修趣意書とで発行者略称が異なるものを抽出する
+
+```sparql
+PREFIX t: <https://w3id.org/jp-textbook/>
+select * where {
+?c a t:CompilingProspectus.
+?c t:textbook ?t.
+?t <http://schema.org/publisher> ?p.
+?c t:publisherAbbreviation ?cabbr.
+?p t:publisherAbbreviation ?pabbr.
+filter (?cabbr != ?pabbr)
+}
+```
+
+### 編修趣意書リソースのうち、単元情報と紐づいていないものを抽出する
+
+（特定の検定年(2020)のものに絞って実行）
+```
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX schema: <http://schema.org/>
+PREFIX textbook: <https://w3id.org/jp-textbook/>
+
+SELECT * WHERE {
+  # 編集趣意書のリソースを取得
+  ?s a textbook:CompilingProspectus.
+  ?s textbook:authorizedYear "2020"^^<http://www.w3.org/2001/XMLSchema#gYear>.
+  # 単元情報リソースが存在しないものをフィルタ
+  FILTER NOT EXISTS {
+    ?unit dct:source ?s .
+  }
+}
+limit 10
+```
+
+### 特定の指導要領細目の下位階層の細目リソースを全て抽出する
+
+```sparql
+PREFIX schema: <http://schema.org/>
+PREFIX cs: <https://w3id.org/jp-cos/>
+select * where { 
+cs:8322203210000000 schema:hasPart+ ?child.
+?child cs:sectionNumberHierarchy ?sectionnumbers.
+?child cs:sectionText ?sectiontext.
+} ORDER BY ASC(?child)
+```
