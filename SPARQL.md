@@ -114,6 +114,18 @@ select count(*) where {
 } 
 ```
 
+### 教科書単元に特定の文字列を含むものを抽出する
+
+以下、「川」の箇所に他の文字列を入れたり、正規表現で条件を書いたりすれば、抽出内容を変えられます。
+
+```sparql
+select * where { 
+  ?s a <https://w3id.org/jp-textbook/TeachingUnit>.
+  ?s <http://schema.org/name> ?name.
+  FILTER (regex(?name, "川"))
+} 
+```
+
 ### 教科書の対応学年のように複数プロパティに分かれているものをカンマ区切りでまとめて抽出する
 
 ```sparql
