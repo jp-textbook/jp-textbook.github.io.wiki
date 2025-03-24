@@ -1,7 +1,14 @@
 ## ロードマップ
 
+[教科書編修趣意書](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364484.htm)で公開されている情報を順次LOD化しています。
+新しいものを優先的にLOD化しています。
 
-Link | 編修趣意書PDF数 | 共通 | 専門 | 編修趣意書基本情報 | 単元情報
+表の「教科書編修趣意書」は[教科書編修趣意書](https://jp-textbook.github.io/about.html#CompilingProspectusShape)リソースのことです。
+教科書編修趣意書がLODとして公開済みになると、教科書リソースのページに「学習指導要領との対照表と配当授業時数表（編修趣意書）」リンクが付与されて、教科書の目次に近い情報をすぐにみることができるようになります。
+
+表の「単元」は[単元](https://jp-textbook.github.io/about.html#TeachingUnitShape)リソースのことです。単元がLODとして公開済みになると、教科書リソースのページに各単元の情報が表示されて教科書の目次に近い情報をすぐにみることができるようになります。また、それぞれの単元リソースのページでは、その単元に関連するNHK for Schoolへの動画の検索がなどができるようになります。
+
+Link | 編修趣意書PDF数 | 共通 | 専門 | [教科書編修趣意書](https://jp-textbook.github.io/about.html#CompilingProspectusShape) | [単元](https://jp-textbook.github.io/about.html#TeachingUnitShape)
 -- | -- | -- | -- | -- | --
 [教科書編修趣意書　高等学校（令和5年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00098.html) | 1 | 1 | 0 | 公開済み | 2025年4月頃公開予定
 [教科書編修趣意書　中学校（令和5年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00088.html) | 133 | - | - | 公開済み | 公開済み
