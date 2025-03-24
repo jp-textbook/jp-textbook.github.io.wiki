@@ -1,6 +1,7 @@
 ## ロードマップ
 
-[教科書編修趣意書](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364484.htm)でPDF公開されている情報を順次LOD化しています。
+教科書の書誌情報は、国立教育政策研究所教育図書館の蔵書情報のデータができしだいLOD化しています。
+教科書編修趣意書の情報は、[教科書編修趣意書](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364484.htm)でPDF公開されしだい順次LOD化しています。
 新しいものを優先的にLOD化しています。
 
 表の「教科書」は[教科書](https://jp-textbook.github.io/about.html#TextbookShape)リソースのことです。
