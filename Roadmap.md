@@ -26,6 +26,6 @@ Link | PDF数 | 共通教科 | 専門教科 | [教科書](https://jp-textbook.gi
 [高等学校（令和4年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00060.html) | 76 | 45 | 31 | 公開済み | 公開済み | 2025年4月頃一部公開予定、残り2025年8月頃公開予定
 [高等学校（令和3年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00014.html) | 239 | 189 | 50 | 公開済み | 公開済み | 2025年8月頃公開予定
 [高等学校（令和2年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_01374.html) | 301 | 253 | 48 | 公開済み | 公開済み | 2025年4月頃に共通の教科を公開予定、残り2025年8月頃に専門の教科を公開予定
-[高等学校（平成26年度以降検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364528.htm) | 527 | 486 | 41 | 公開済み | 公開済み | 未定
-[高等学校（平成25年度以前検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1367018.htm) | 114 | 114 | 0 | 公開済み | 公開済み | 未定
+[高等学校（平成26年度以降検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364528.htm) | 528 | 487 | 41 | 公開済み | 公開済み | 未定
+[高等学校（平成25年度以前検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1367018.htm) | 112 | 112 | 0 | 公開済み | 公開済み | 未定
 
