@@ -13,7 +13,17 @@
 
 表の「単元」は[単元](https://jp-textbook.github.io/about.html#TeachingUnitShape)リソースのことです。「単元」がLODとして公開済みになると、教科書リソースのページに各単元の情報が表示されて教科書の目次に近い情報をすぐにみることができるようになります。また、それぞれの単元リソースのページでは、その単元に関連するNHK for Schoolへの動画の検索がなどができるようになります。
 
-### ロードマップ：文部科学省が公開している教科書編修趣意書PDFリスト
+### ロードマップ：対応学習指導要領ごと
+
+学習指導要領改訂時期 | [教科書](https://jp-textbook.github.io/about.html#TextbookShape) | [教科書編修趣意書](https://jp-textbook.github.io/about.html#CompilingProspectusShape) | [単元](https://jp-textbook.github.io/about.html#TeachingUnitShape)| 備考
+-- | -- | -- | -- | --
+現行学習指導要領（平成29・30・31年改訂） | 公開済み* | 公開済み | 一部公開済み、残り優先入力中 | *新規分は当該年度の8月頃に順次公開予定
+旧学習指導要領（平成20・21年改訂） | 公開済み | 公開済み | 未定 | （編集趣意書情報は一部ウェブ公開あり）
+旧学習指導要領（平成10・11年改訂） | 公開済み | - | - | （編集趣意書情報はウェブ公開なし）
+旧学習指導要領（平成元年改訂） | 公開済み | - | - | （編集趣意書情報はウェブ公開なし）
+旧学習指導要領（昭和52・53・54年改訂）以前 | 未定 | - | - | （編集趣意書情報はウェブ公開なし）
+
+### ロードマップ：教科書編修趣意書と単元について
 
 以下は、文部科学省[教科書編修趣意書](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364484.htm)でPDF公開されていてるページごとにLOD化のロードマップをまとめたものです。ウェブ公開されている全ての教科書編修趣意書をリストアップしています。
 
@@ -39,6 +49,7 @@ Link | PDF数 | 共通教科 | 専門教科 | [教科書](https://jp-textbook.gi
 [中学校（平成26年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364525.htm) | 104 | - | - | 公開済み | 公開済み | 未定
 [高等学校（平成26年度以降検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364528.htm) | 528 | 487 | 41 | 公開済み | 公開済み | 未定
 [高等学校（平成25年度以前検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1367018.htm) | 112 | 112 | 0 | 公開済み | 公開済み | 未定
+
 
 
 
