@@ -13,6 +13,12 @@
 
 表の「単元」は[単元](https://jp-textbook.github.io/about.html#TeachingUnitShape)リソースのことです。「単元」がLODとして公開済みになると、教科書リソースのページに各単元の情報が表示されて教科書の目次に近い情報をすぐにみることができるようになります。また、それぞれの単元リソースのページでは、その単元に関連するNHK for Schoolへの動画の検索がなどができるようになります。
 
+### ロードマップ：文部科学省が公開している教科書編修趣意書PDFリスト
+
+以下は、文部科学省[教科書編修趣意書](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364484.htm)でPDF公開されいてるページごとにLOD化のロードマップをまとめたものです。
+
+#### 現行の学習指導要領に対応した教科書
+
 Link | PDF数 | 共通教科 | 専門教科 | [教科書](https://jp-textbook.github.io/about.html#TextbookShape) | [教科書編修趣意書](https://jp-textbook.github.io/about.html#CompilingProspectusShape) | [単元](https://jp-textbook.github.io/about.html#TeachingUnitShape)
 -- | -- | -- | -- | -- | -- | --
 [小学校（令和4年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00075.html) | 197 | - | - | 公開済み | 公開済み | 公開済み
@@ -20,12 +26,21 @@ Link | PDF数 | 共通教科 | 専門教科 | [教科書](https://jp-textbook.gi
 [中学校（令和5年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00088.html) | 133 | - | - | 2025年8月頃公開予定 | 公開済み | 公開済み
 [中学校（令和2年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00013.html) | 1 | - | - | 公開済み | 公開済み | 公開済み
 [中学校（令和元年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00001.html) | 132 | - | - | 公開済み | 公開済み | 公開済み
-[中学校（平成29年度検定）　※特別の教科　道徳のみ](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1404425.htm) | 24 | - | - | 公開済み | 公開済み | 未定
-[中学校（平成26年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364525.htm) | 104 | - | - | 公開済み | 公開済み | 未定
 [高等学校（令和5年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00098.html) | 1 | 1 | 0 | 2025年8月頃公開予定 | 公開済み | 2025年4月頃公開予定
 [高等学校（令和4年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00060.html) | 76 | 45 | 31 | 公開済み | 公開済み | 2025年4月頃一部公開予定、残り2025年8月頃公開予定
 [高等学校（令和3年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00014.html) | 239 | 189 | 50 | 公開済み | 公開済み | 2025年8月頃公開予定
 [高等学校（令和2年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_01374.html) | 301 | 253 | 48 | 公開済み | 公開済み | 2025年4月頃に共通の教科を公開予定、2025年8月頃に専門の教科を公開予定
+
+#### 旧学習指導要領（平成20・21年改訂）に対応した教科書
+
+Link | PDF数 | 共通教科 | 専門教科 | [教科書](https://jp-textbook.github.io/about.html#TextbookShape) | [教科書編修趣意書](https://jp-textbook.github.io/about.html#CompilingProspectusShape) | [単元](https://jp-textbook.github.io/about.html#TeachingUnitShape)
+-- | -- | -- | -- | -- | -- | --
+[中学校（平成29年度検定）　※特別の教科　道徳のみ](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1404425.htm) | 24 | - | - | 公開済み | 公開済み | 未定
+[中学校（平成26年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364525.htm) | 104 | - | - | 公開済み | 公開済み | 未定
 [高等学校（平成26年度以降検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364528.htm) | 528 | 487 | 41 | 公開済み | 公開済み | 未定
 [高等学校（平成25年度以前検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1367018.htm) | 112 | 112 | 0 | 公開済み | 公開済み | 未定
+
+
+
+
 
