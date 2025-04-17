@@ -1,19 +1,20 @@
-## ロードマップ
+# 教科書LODのロードマップ
 
-教科書の書誌情報は、国立教育政策研究所教育図書館の蔵書情報のデータができしだいLOD化しています。
-教科書編修趣意書の情報は、[教科書編修趣意書](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364484.htm)でPDF公開されしだい順次LOD化しています。
+教科書の書誌情報は、国立教育政策研究所教育図書館の蔵書情報のデータが入力されたタイミングでLOD化しています。
+教科書編修趣意書の情報は、[教科書編修趣意書](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364484.htm)でPDF公開されるタイミングで順次LOD化しています。
 新しいものを優先的にLOD化しています。
 
-表の「教科書」は[教科書](https://jp-textbook.github.io/about.html#TextbookShape)リソースのことです。
-「教科書」がLODとして公開済みになると、教科書リソースのページが作られて、教科書のタイトルや著者、教科などの基本的な情報が閲覧できます。
-注：「教科書」の情報は国立教育政策研究所教育図書館の蔵書情報のデータをいただいて作成している関係上、教科書の使用年度の８月頃にデータが出来上がるため、教科書書誌情報の公開の前に「教科書編修趣意書」や「単元」が公開になってしまう場合があります。
+以下の表の「教科書」は[教科書](https://jp-textbook.github.io/about.html#TextbookShape)リソースのことです。
+「教科書」がLODとして公開済みになると、教科書リソースのページが作られ、教科書のタイトルや著者、教科などの基本的な情報が閲覧できます。
+注：「教科書」の情報は国立教育政策研究所教育図書館の蔵書情報のデータをもとに作成している都合により、教科書蔵書データが使用年度の8月頃にデータ登録が完了するため、教科書の書誌情報が公開される前に「教科書編修趣意書」や「単元」が公開されてしまう場合があります。
 
-表の「教科書編修趣意書」は[教科書編修趣意書](https://jp-textbook.github.io/about.html#CompilingProspectusShape)リソースのことです。
-「教科書編修趣意書」がLODとして公開済みになると、教科書リソースのページに「学習指導要領との対照表と配当授業時数表（編修趣意書）」リンクが付与されて、教科書の目次に近い情報をすぐにみることができるようになります。
+表中の「教科書編修趣意書」は[教科書編修趣意書](https://jp-textbook.github.io/about.html#CompilingProspectusShape)リソースのことです。
+「教科書編修趣意書」がLODとして公開済みになると、教科書リソースのページに「学習指導要領との対照表と配当授業時数表（編修趣意書）」リンクが付与されて、教科書の目次に近い情報をすぐにみられるようになります。
 
-表の「単元」は[単元](https://jp-textbook.github.io/about.html#TeachingUnitShape)リソースのことです。「単元」がLODとして公開済みになると、教科書リソースのページに各単元の情報が表示されて教科書の目次に近い情報をすぐにみることができるようになります。また、それぞれの単元リソースのページでは、その単元に関連するNHK for Schoolへの動画の検索がなどができるようになります。
+表中の「単元」は[単元](https://jp-textbook.github.io/about.html#TeachingUnitShape)リソースのことです。「単元」がLODとして公開済みになると、教科書リソースのページに各単元の情報が表示されて教科書の目次に近い情報をすぐにみられるようになります。
+また、それぞれの単元リソースのページでは、その単元に関連するNHK for School動画などを検索できるようになります。
 
-### ロードマップ：対応学習指導要領ごと
+## ロードマップ：対応学習指導要領ごと
 
 学習指導要領改訂時期 | [教科書](https://jp-textbook.github.io/about.html#TextbookShape) | [教科書編修趣意書](https://jp-textbook.github.io/about.html#CompilingProspectusShape) | [単元](https://jp-textbook.github.io/about.html#TeachingUnitShape)| 備考
 -- | -- | -- | -- | --
@@ -23,11 +24,11 @@
 旧学習指導要領（平成元年改訂） | 公開済み | - | - | （編集趣意書情報はウェブ公開なし）
 旧学習指導要領（昭和52・53・54年改訂）以前 | 未定 | - | - | （編集趣意書情報はウェブ公開なし）
 
-### ロードマップ：教科書編修趣意書と単元について
+## ロードマップ：教科書編修趣意書と単元について
 
-以下は、文部科学省[教科書編修趣意書](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364484.htm)でPDF公開されていてるページごとにLOD化のロードマップをまとめたものです。ウェブ公開されている全ての教科書編修趣意書をリストアップしています。
+以下は、文部科学省[教科書編修趣意書](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364484.htm)でPDF公開されているページごとにLOD化のロードマップをまとめたものです。ウェブ公開されている全ての教科書編修趣意書をリストアップしています。
 
-#### 現行の学習指導要領に対応した教科書
+### 現行の学習指導要領に対応した教科書
 
 Link | PDF数 | 共通教科 | 専門教科 | [教科書](https://jp-textbook.github.io/about.html#TextbookShape) | [教科書編修趣意書](https://jp-textbook.github.io/about.html#CompilingProspectusShape) | [単元](https://jp-textbook.github.io/about.html#TeachingUnitShape)
 -- | -- | -- | -- | -- | -- | --
@@ -41,7 +42,7 @@ Link | PDF数 | 共通教科 | 専門教科 | [教科書](https://jp-textbook.gi
 [高等学校（令和3年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00014.html) | 239 | 189 | 50 | 公開済み | 公開済み | 2025年8月頃公開予定
 [高等学校（令和2年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_01374.html) | 301 | 253 | 48 | 公開済み | 公開済み | 一部公開済み（共通は公開、専門は2025年8月頃予定）
 
-#### 旧学習指導要領（平成20・21年改訂）に対応した教科書
+### 旧学習指導要領（平成20・21年改訂）に対応した教科書
 
 Link | PDF数 | 共通教科 | 専門教科 | [教科書](https://jp-textbook.github.io/about.html#TextbookShape) | [教科書編修趣意書](https://jp-textbook.github.io/about.html#CompilingProspectusShape) | [単元](https://jp-textbook.github.io/about.html#TeachingUnitShape)
 -- | -- | -- | -- | -- | -- | --
@@ -49,9 +50,3 @@ Link | PDF数 | 共通教科 | 専門教科 | [教科書](https://jp-textbook.gi
 [中学校（平成26年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364525.htm) | 104 | - | - | 公開済み | 公開済み | 未定
 [高等学校（平成26年度以降検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1364528.htm) | 528 | 487 | 41 | 公開済み | 公開済み | 未定
 [高等学校（平成25年度以前検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1367018.htm) | 112 | 112 | 0 | 公開済み | 公開済み | 未定
-
-
-
-
-
-
