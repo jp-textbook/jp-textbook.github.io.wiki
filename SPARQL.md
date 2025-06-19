@@ -114,6 +114,18 @@ select count(*) where {
 } 
 ```
 
+### 使用年度が2024年度の小学校の教科書のタイトル数を抽出する
+
+```sparql
+PREFIX t: <https://w3id.org/jp-textbook/>
+PREFIX nier: <http://dl.nier.go.jp/library/vocab/>
+select count(*) where { 
+?s a <https://w3id.org/jp-textbook/Textbook>.
+?s t:school <https://w3id.org/jp-textbook/school/小学校>.
+?s t:usageYear "2024"^^xsd:gYear.
+}
+```
+
 ### 教科書単元タイトルに特定の文字列を含むものを抽出する
 
 以下、「川」の箇所に他の文字列を入れたり、正規表現で条件を書いたりすれば、抽出内容を変えられます。
