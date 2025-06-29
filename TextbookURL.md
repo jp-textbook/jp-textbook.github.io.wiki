@@ -28,9 +28,13 @@ https://w3id.org/jp-textbook/学校種別/検定年/教科書記号/教科書番
 
 教科書記号とは、検定後の教科書に対して教科書の種目の識別のために、文部科学省が教科書の教科や科目や受理種目などのあるまとまりごと（例：生活、数学I、現代の国語、工業、書写、地図）に付与した記号で、「[教科書目録（発行予定の教科書の一覧）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/mokuroku.htm)」の表では「教科書の記号・番号」の列に記述されている教科書番号以外の文字列（例：数I、現国）のことです。 教科書の表紙や奥付などにかならず記載されています。 
 
+参考：教科書記号についての詳細は別のページ：[TextbookSymbol](https://github.com/jp-textbook/jp-textbook.github.io/wiki/TextbookSymbol)にまとめています。
+
 ## 教科書番号
 
 教科書番号とは、検定後の教科書に対して教科書の識別のために、文部科学省が教科書ごとに付与した番号で、「[教科書目録（発行予定の教科書の一覧）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/mokuroku.htm)」で公開されています。「[教科書目録（発行予定の教科書の一覧）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/mokuroku.htm)」の表では「教科書の記号・番号」の列に記述されている番号のことです。 教科書の表紙や奥付などにかならず記載されています。 
+
+参考：教科書番号についての詳細は別のページ：[TextbookNumber](https://github.com/jp-textbook/jp-textbook.github.io/wiki/TextbookNumber)にまとめています。
 
 ## 根拠規則（検定年、学校種別）
 
