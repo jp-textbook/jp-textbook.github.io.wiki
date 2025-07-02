@@ -18,11 +18,11 @@
 
 学習指導要領改訂時期 | [教科書](https://jp-textbook.github.io/about.html#TextbookShape) | [教科書編修趣意書](https://jp-textbook.github.io/about.html#CompilingProspectusShape) | [単元](https://jp-textbook.github.io/about.html#TeachingUnitShape)| 備考
 --- | --- | --- | --- | ---
-現行学習指導要領<br/>平成29・30・31年改訂 | :white_check_mark:公開済※ | :white_check_mark:公開済 | 小学校・中学校分は公開済、高等学校分は優先入力中 | ※新規分は教科書使用年度の8月頃に順次公開予定
-旧学習指導要領<br/>平成20・21年改訂 | :white_check_mark:公開済 | :white_check_mark:公開済 | 未定 | （編集趣意書情報は一部ウェブ公開あり）
-旧学習指導要領<br/>平成10・11年改訂 | :white_check_mark:公開済 | - | - | （編集趣意書情報はウェブ公開なし）
-旧学習指導要領<br/>平成元年改訂 | :white_check_mark:公開済 | - | - | （編集趣意書情報はウェブ公開なし）
-旧学習指導要領<br/>昭和52・53・54年改訂以前 | 未定 | - | - | （編集趣意書情報はウェブ公開なし）
+現行学習指導要領（平成29・30・31年改訂） | :white_check_mark:公開済※ | :white_check_mark:公開済 | 小学校・中学校分は公開済、高等学校分は優先入力中 | ※新規分は教科書使用年度の8月頃に順次公開予定
+旧学習指導要領（平成20・21年改訂） | :white_check_mark:公開済 | :white_check_mark:公開済 | 未定 | （編集趣意書情報は一部ウェブ公開あり）
+旧学習指導要領（平成10・11年改訂） | :white_check_mark:公開済 | - | - | （編集趣意書情報はウェブ公開なし）
+旧学習指導要領（平成元年改訂） | :white_check_mark:公開済 | - | - | （編集趣意書情報はウェブ公開なし）
+旧学習指導要領（昭和52・53・54年改訂以前） | 未定 | - | - | （編集趣意書情報はウェブ公開なし）
 
 ## ロードマップ：教科書編修趣意書と単元について
 
