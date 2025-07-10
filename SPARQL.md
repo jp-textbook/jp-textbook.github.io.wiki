@@ -21,13 +21,20 @@ SPARQLエンドポイントは以下のURLからアクセスできます（試�
 9. すると、json でデータが表示されます。
 10. ブラウザ上で右クリックして「名前を付けて保存」としてファイルとして保存します。
 
-## jsonデータをCSVに変換する方法
+## jsonデータをCSVやTSVに変換する方法(jqコマンドを使用する方法）
 
-https://matthewlincoln.net/2015/06/04/jq-and-sparql.html
+jqコマンドを使う方法が簡単です。インストールして使います。
 
-を使う。
+使い方は、https://matthewlincoln.net/2015/06/04/jq-and-sparql.html を参照します。
+（csvにするやり方が書いてあります）
 
-## jsonデータをTSVに変換する方法
+TSVにする場合は、`@csv`を`@tsv`にすればよい。
+
+```sh
+jq -r '.head.vars as $fields | ($fields | @tsv), (.results.bindings[] | [.[$fields[]].value] | @tsv)' sparql.json > sparql.csv
+```
+
+## jsonデータをTSVに変換する方法（rubyを使う方法）
 
 以下のようなruby を実行します（ワンライナーコマンドです）。
 
