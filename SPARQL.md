@@ -303,3 +303,25 @@ cs:8322203210000000 schema:hasPart+ ?child.
 ?child cs:sectionText ?sectiontext.
 } ORDER BY ASC(?child)
 ```
+
+### 高校の種目一覧を出力する
+
+2022年の高等学校学習指導要領に対応する「種目URI」、「種目順」、「共通か専門か」を出力する。
+
+```sparql
+PREFIX t: <https://w3id.org/jp-textbook/>
+PREFIX qb: <http://purl.org/linked-data/cube#>
+
+SELECT ?s ?no ?type
+WHERE {
+  ?s a <https://w3id.org/jp-textbook/curriculum/Subject> .
+  ?s qb:order ?no .
+  ?s t:subjectType ?type .
+  VALUES ?type {
+    <https://w3id.org/jp-textbook/curriculum/高等学校/2022/Common>
+    <https://w3id.org/jp-textbook/curriculum/高等学校/2022/Special>
+  }
+}
+ORDER BY ?type ?no
+
+```
