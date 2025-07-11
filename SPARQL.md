@@ -358,3 +358,5 @@ WHERE {
 }
 ORDER BY ?areaNo ?no
 ```
+中学校は、
+`<https://w3id.org/jp-textbook/curriculum/小学校/2020>`を`<https://w3id.org/jp-textbook/curriculum/中学校/2021>`にするとよい
