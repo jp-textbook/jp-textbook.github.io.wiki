@@ -333,3 +333,28 @@ WHERE {
 ORDER BY ?type ?areaNo ?no
 
 ```
+
+### 小学校の教科と種目一覧を出力する
+
+2020年の小学校学習指導要領に対応する「種目名（日本語）」、「種目順」、「種目URI」、「教科名（日本語）」、「教科順」、「教科URI」を出力する。
+
+```SPARQL
+PREFIX t: <https://w3id.org/jp-textbook/>
+PREFIX qb: <http://purl.org/linked-data/cube#>
+
+SELECT ?nameS ?no ?s ?nameSA ?areaNo ?area
+WHERE {
+  ?s a <https://w3id.org/jp-textbook/curriculum/Subject> .
+  ?s qb:order ?no .
+  ?s <http://schema.org/name> ?nameS .
+  FILTER(lang(?nameS) = "ja") .
+
+  ?area t:hasSubject ?s .
+  ?area qb:order ?areaNo .
+  ?area <http://schema.org/name> ?nameSA .
+  FILTER(lang(?nameSA) = "ja") .
+
+  <https://w3id.org/jp-textbook/curriculum/小学校/2020> t:hasSubjectArea ?area .
+}
+ORDER BY ?areaNo ?no
+```
