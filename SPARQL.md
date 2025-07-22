@@ -185,13 +185,15 @@ SELECT * WHERE {
 ?s textbook:school textbook:school\/小学校.
 ?s textbook:authorizedYear "2023"^^<http://www.w3.org/2001/XMLSchema#gYear>.
 ?s schema:name ?title.
-?s schema:workExample/schema:isPartOf ?textbook .
-?s schema:workExample/schema:pagination ?page .
+?s schema:workExample ?example.
+?example schema:isPartOf ?textbook.
+?example schema:pagination ?page.
+
  optional { ?s textbook:unit1 ?unit1 }.
  optional { ?s textbook:unit2 ?unit2 }.
  optional { ?s textbook:unit3 ?unit3 }.
  optional { ?s textbook:unit4 ?unit4 }.
-} LIMIT 10
+}
 ```
 
 ### 教科書と編修趣意書とで対応する教科（または種目）が異なるものを抽出する
