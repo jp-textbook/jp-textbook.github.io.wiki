@@ -18,7 +18,7 @@
 
 学習指導要領改訂時期 | [教科書](https://jp-textbook.github.io/about.html#TextbookShape) | [教科書編修趣意書](https://jp-textbook.github.io/about.html#CompilingProspectusShape) | [単元](https://jp-textbook.github.io/about.html#TeachingUnitShape)| 備考
 --- | --- | --- | --- | ---
-現行学習指導要領（平成29・30・31年改訂） | :white_check_mark:公開済※ | :white_check_mark:公開済 | 小学校・中学校分は公開済、高等学校分は優先入力中 | ※新規分は教科書使用年度の8月頃に順次公開予定
+現行学習指導要領（平成29・30・31年改訂） | :white_check_mark:公開済※ | :white_check_mark:公開済 | :white_check_mark:公開済 | ※新規分は教科書使用年度の8月頃に順次公開予定
 旧学習指導要領（平成20・21年改訂） | :white_check_mark:公開済 | :white_check_mark:公開済 | 未定 | （編集趣意書情報は一部ウェブ公開あり）
 旧学習指導要領（平成10・11年改訂） | :white_check_mark:公開済 | - | - | （編集趣意書情報はウェブ公開なし）
 旧学習指導要領（平成元年改訂） | :white_check_mark:公開済 | - | - | （編集趣意書情報はウェブ公開なし）
@@ -39,9 +39,9 @@ Link | PDF数 | 共通教科 | 専門教科 | [教科書](https://jp-textbook.gi
 [中学校（令和元年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00001.html) | 132 | - | - | :white_check_mark:公開済 | :white_check_mark:公開済 | :white_check_mark:公開済
 [高等学校（令和6年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00100.html) | 253 | 236 | 17 | 2026年8月頃公開予定 | 2025年8月頃公開予定 | 未定
 [高等学校（令和5年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00098.html) | 1 | 1 | 0 | :white_check_mark:公開済 | :white_check_mark:公開済 | :white_check_mark:公開済
-[高等学校（令和4年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00060.html) | 76 | 45 | 31 | :white_check_mark:公開済 | :white_check_mark:公開済 | 一部公開済み（残りは2025年8月頃予定）
-[高等学校（令和3年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00014.html) | 239 | 189 | 50 | :white_check_mark:公開済 | :white_check_mark:公開済 | 2025年8月頃公開予定
-[高等学校（令和2年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_01374.html) | 301 | 253 | 48 | :white_check_mark:公開済 | :white_check_mark:公開済 | 一部公開済み（共通は公開、専門は2025年8月頃予定）
+[高等学校（令和4年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00060.html) | 76 | 45 | 31 | :white_check_mark:公開済 | :white_check_mark:公開済 | :white_check_mark:公開済
+[高等学校（令和3年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00014.html) | 239 | 189 | 50 | :white_check_mark:公開済 | :white_check_mark:公開済 | :white_check_mark:公開済
+[高等学校（令和2年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_01374.html) | 301 | 253 | 48 | :white_check_mark:公開済 | :white_check_mark:公開済 | :white_check_mark:公開済
 
 ### 旧学習指導要領（平成20・21年改訂）に対応した教科書
 
