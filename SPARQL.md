@@ -31,7 +31,7 @@ jqコマンドを使う方法が簡単です。インストールして使いま
 TSVにする場合は、`@csv`を`@tsv`にすればよい。
 
 ```sh
-jq -r '.head.vars as $fields | ($fields | @tsv), (.results.bindings[] | [.[$fields[]].value] | @tsv)' sparql.json > sparql.csv
+jq -r '.head.vars as $fields | ($fields | @tsv), (.results.bindings[] | [.[$fields[]].value] | @tsv)' sparql.json > sparql.tsv
 ```
 
 ## jsonデータをTSVに変換する方法（rubyを使う方法）
