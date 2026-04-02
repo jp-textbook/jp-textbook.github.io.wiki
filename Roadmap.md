@@ -14,6 +14,8 @@
 表中の「単元」は[単元](https://jp-textbook.github.io/about.html#TeachingUnitShape)リソースのことです。「単元」がLODとして公開済みになると、教科書リソースのページに各単元の情報が表示されて教科書の目次に近い情報をすぐにみられるようになります。
 また、それぞれの単元リソースのページでは、その単元に関連するNHK for School動画などを検索できるようになります。
 
+表中の「配当時数」は、[配当時数](https://jp-textbook.github.io/about.html#DurationLUShape) リソースのことです。「配当時数」がLODで公開済みになると、単元リソースのページでその単元の配当時数を見られるようになります。配当時数は、代表的な値や幅がある場合は最大値や最小値なども数値で入力しています。
+
 ## ロードマップ：対応学習指導要領ごと
 
 学習指導要領改訂時期 | [教科書](https://jp-textbook.github.io/about.html#TextbookShape) | [教科書編修趣意書](https://jp-textbook.github.io/about.html#CompilingProspectusShape) | [単元](https://jp-textbook.github.io/about.html#TeachingUnitShape) | [配当時数](https://jp-textbook.github.io/about.html#DurationLUShape) | 備考
