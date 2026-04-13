@@ -1,7 +1,7 @@
 # 教科書番号
 
 教科書番号とは、検定後の教科書に対して教科書の識別のために、文部科学省が教科書ごとに付与した番号で、「[教科書目録（発行予定の教科書の一覧）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/mokuroku.htm)」で公開されています。「[教科書目録（発行予定の教科書の一覧）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/mokuroku.htm)」の表では「教科書の記号・番号」の列に記述されている番号のことです。
-教科書の表紙や奥付などにかならず記載されています。
+教科書の表紙や奥付などにかならず記載されています（参照：[根拠規則](https://github.com/jp-textbook/jp-textbook.github.io/wiki/TextbookSymbol)）。
 学校種別、検定年、教科書記号、教科書番号がわかれば教科書を一意に特定できます。
 教科書や教科書ガイドや教材の注文などに利用されたり、図書館の蔵書検索の結果に表示されていたりします。
 
