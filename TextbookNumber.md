@@ -43,7 +43,7 @@
 * 2025年検定の教科書は、高等学校の教科書が7桁でした。（この年は小学校と中学校の教科書は検定されたものがありません）
     * [教科書編修趣意書　高等学校（令和6年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00100.html)より
 
-## 教育図書館の「[戦後教科書](http://www.nier.go.jp/digital-library/textbook)」のデータからわかる桁数
+## 教育図書館の「[戦後教科書](https://nierlib.nier.go.jp/lib/database/TEXTBOOK/advanced/)」のデータからわかる桁数
 古い教科書について、教科書LODに掲載していませんが、教育図書館の「戦後教科書」データベースのデータを調べてますと、以下のような結果になりました。
 
 * 1977年から1990年検定の教科書の教科書番号もすべて3桁でした。
