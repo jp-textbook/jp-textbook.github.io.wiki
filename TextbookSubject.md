@@ -68,3 +68,32 @@
 教科を対象としているものは教科名と同じ名の種目になっています。分野については「教科（分野）」という名称になっています、科目は科目名のみで「英語」、
 教科の一部を対象としている場合は、音楽教科の教科書の種目名の命名規則は「教科（内容）」のようになっており、「音楽（一般）」「音楽（器楽合奏）」となっていますが、「書写」の場合は、国語（書写）とはならずに、「書写」となっているようです。このように種目名をみただけでは、教科全体を対象としているのか、教科の一部を対象としているのか、分野なのか、科目なのかは一意に判別できる状況ではありません。
 
+## 高等学校の教科書の種目
+
+現行の学習指導要領（[平成29～31年　告示](https://w3id.org/jp-cos/period/H29toH31)）に対応した
+高等学校の教科書の種目について紹介したいと思います。
+
+高等学校の教科書の種目は、「科目」全体を対象としており、かつ種目名が科目名と同一であるものが大部分です。235の種別のうち222（94.5%）がこれにあたります。
+残りの13(5.5%)を挙げてみますと表3のようになります。
+
+表3 高等学校の教科書の種目のうち同一名の「科目名」がないもの
+
+種目名3 | 対象とする学習指導要領LODの教科か科目URI2 | 説明
+-- | -- | --
+[地図](https://w3id.org/jp-textbook/curriculum/高等学校/2022/地理歴史/地図) | https://w3id.org/jp-cos/UpperSecondary/2018/地理歴史 | 教科の一部（地理歴史の地図に関する内容）
+[保健体育](https://w3id.org/jp-textbook/curriculum/高等学校/2022/保健体育/保健体育) | https://w3id.org/jp-cos/UpperSecondary/2018/保健体育 | 教科全体（保健体育という科目はない、「体育」「保健」はある）
+[機械製図](https://w3id.org/jp-textbook/curriculum/高等学校/2022/工業/機械製図) | https://w3id.org/jp-cos/UpperSecondary/2018/工業/製図 | 特定の分野に関する製図の科目全体
+[電子機械製図](https://w3id.org/jp-textbook/curriculum/高等学校/2022/工業/電子機械製図) | https://w3id.org/jp-cos/UpperSecondary/2018/工業/製図 | 特定の分野に関する製図の科目全体
+[自動車製図](https://w3id.org/jp-textbook/curriculum/高等学校/2022/工業/自動車製図) | https://w3id.org/jp-cos/UpperSecondary/2018/工業/製図 | 特定の分野に関する製図の科目全体
+[電気製図](https://w3id.org/jp-textbook/curriculum/高等学校/2022/工業/電気製図) | https://w3id.org/jp-cos/UpperSecondary/2018/工業/製図 | 特定の分野に関する製図の科目全体
+[電子製図](https://w3id.org/jp-textbook/curriculum/高等学校/2022/工業/電子製図) | https://w3id.org/jp-cos/UpperSecondary/2018/工業/製図 | 特定の分野に関する製図の科目全体
+[建築製図](https://w3id.org/jp-textbook/curriculum/高等学校/2022/工業/建築製図) | https://w3id.org/jp-cos/UpperSecondary/2018/工業/製図 | 特定の分野に関する製図の科目全体
+[設備工業製図](https://w3id.org/jp-textbook/curriculum/高等学校/2022/工業/設備工業製図) | https://w3id.org/jp-cos/UpperSecondary/2018/工業/製図 | 特定の分野に関する製図の科目全体
+[土木製図](https://w3id.org/jp-textbook/curriculum/高等学校/2022/工業/土木製図) | https://w3id.org/jp-cos/UpperSecondary/2018/工業/製図 | 特定の分野に関する製図の科目全体
+[材料技術製図](https://w3id.org/jp-textbook/curriculum/高等学校/2022/工業/材料技術製図) | https://w3id.org/jp-cos/UpperSecondary/2018/工業/製図 | 特定の分野に関する製図の科目全体
+[インテリア製図](https://w3id.org/jp-textbook/curriculum/高等学校/2022/工業/インテリア製図) | https://w3id.org/jp-cos/UpperSecondary/2018/工業/製図 | 特定の分野に関する製図の科目全体
+[デザイン製図](https://w3id.org/jp-textbook/curriculum/高等学校/2022/工業/デザイン製図) | https://w3id.org/jp-cos/UpperSecondary/2018/工業/製図 | 特定の分野に関する製図の科目全体
+
+
+表3でしめすとおり、「地図」は教科：地理歴史の一部を対象としている種目です。保健体育は科目の上位階層の教科を対象とする種目です。残りの11は、機械製図、電子製図のように「～製図」という種目ですが、これらは特定の分野に関する製図の科目を対象とした種目です。これは、学習指導要領にはこれらの特定の分野名（機械、電子など）を冠した製図の科目名の記載はないが開設可能な科目であり、そのような科目を対象とした種目のようです。教科書LODではこれらの「～製図」は特定の分野を対象としない製図の科目：「製図」とひもづけて
+います。教科書編修趣意書の単元の情報を参照すると学習指導要領の「製図」科目の内容と関連付けてあることなどを根拠としています。
