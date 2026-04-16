@@ -33,3 +33,38 @@
 しかし、書写や地図や保険のように、教科の一部を対象としていて、教科名とは異なる種目もあります。
 また、英語のように、教科ではなく教科の下位階層にあたる科目を対象としている種目もあります。
 
+## 中学校の種目
+
+現行の学習指導要領（[平成29～31年　告示](https://w3id.org/jp-cos/period/H29toH31)）に対応した
+中学校の教科書の種目を挙げて紹介したいと思います。
+
+中学校の教科書の種目は、さまざまなパターンがあります。
+
+表2: 中学校の教科書の種目
+
+種目名 | 対象とする学習指導要領LODの教科か科目URI2 | 説明
+-- | -- | --
+[国語](https://w3id.org/jp-textbook/curriculum/中学校/2021/国語/国語) | https://w3id.org/jp-cos/LowerSecondary/2017/国語 | 教科の大部分（国語のうち書写の内容以外）
+[書写](https://w3id.org/jp-textbook/curriculum/中学校/2021/国語/書写) | https://w3id.org/jp-cos/LowerSecondary/2017/国語 | 教科の一部（国語のうち書写の内容）
+[社会(地理的分野)](https://w3id.org/jp-textbook/curriculum/中学校/2021/社会/社会(地理的分野)) | https://w3id.org/jp-cos/LowerSecondary/2017/社会/地理的分野 | 分野全体
+[社会(歴史的分野)](https://w3id.org/jp-textbook/curriculum/中学校/2021/社会/社会(歴史的分野)) | https://w3id.org/jp-cos/LowerSecondary/2017/社会/歴史的分野 | 分野全体
+[社会(公民的分野)](https://w3id.org/jp-textbook/curriculum/中学校/2021/社会/社会(公民的分野)) | https://w3id.org/jp-cos/LowerSecondary/2017/社会/公民的分野 | 分野全体
+[地図](https://w3id.org/jp-textbook/curriculum/中学校/2021/社会/地図) | https://w3id.org/jp-cos/LowerSecondary/2017/社会 | 教科の一部（社会のうち地図に関する内容）
+[数学](https://w3id.org/jp-textbook/curriculum/中学校/2021/数学/数学) | https://w3id.org/jp-cos/LowerSecondary/2017/数学 | 教科全体
+[理科](https://w3id.org/jp-textbook/curriculum/中学校/2021/理科/理科) | https://w3id.org/jp-cos/LowerSecondary/2017/理科 | 教科全体
+[音楽(一般)](https://w3id.org/jp-textbook/curriculum/中学校/2021/音楽/音楽(一般)) | https://w3id.org/jp-cos/LowerSecondary/2017/音楽 | 教科の一部
+[音楽(器楽合奏)](https://w3id.org/jp-textbook/curriculum/中学校/2021/音楽/音楽(器楽合奏)) | https://w3id.org/jp-cos/LowerSecondary/2017/音楽 | 教科の一部
+[美術](https://w3id.org/jp-textbook/curriculum/中学校/2021/美術/美術) | https://w3id.org/jp-cos/LowerSecondary/2017/美術 | 教科全体
+[保健体育](https://w3id.org/jp-textbook/curriculum/中学校/2021/保健体育/保健体育) | https://w3id.org/jp-cos/LowerSecondary/2017/保健体育 | 教科全体
+[技術・家庭(技術分野)](https://w3id.org/jp-textbook/curriculum/中学校/2021/技術・家庭/技術・家庭(技術分野)) | https://w3id.org/jp-cos/LowerSecondary/2017/技術・家庭/技術分野 | 分野全体
+[技術・家庭(家庭分野)](https://w3id.org/jp-textbook/curriculum/中学校/2021/技術・家庭/技術・家庭(家庭分野)) | https://w3id.org/jp-cos/LowerSecondary/2017/技術・家庭/家庭分野 | 分野全体
+[英語](https://w3id.org/jp-textbook/curriculum/中学校/2021/外国語/英語) | https://w3id.org/jp-cos/LowerSecondary/2017/外国語/英語 | 科目全体
+[道徳](https://w3id.org/jp-textbook/curriculum/中学校/2021/道徳/道徳) | https://w3id.org/jp-cos/LowerSecondary/2017/道徳 | 教科全体
+
+表2に示すように、数学や理科など教科全体を対象とする種目、書写や地図のように教科の一部を対象とする種目、
+教科の下位階層にあたる分野や科目を対象とする種目（社会（地理的分野））や英語）などがあります。
+
+また、種目名については、さまざまなパターンの命名規則となっているようです。
+教科を対象としているものは教科名と同じ名の種目になっています。分野については「教科（分野）」という名称になっています、科目は科目名のみで「英語」、
+教科の一部を対象としている場合は、音楽教科の教科書の種目名の命名規則は「教科（内容）」のようになっており、「音楽（一般）」「音楽（器楽合奏）」となっていますが、「書写」の場合は、国語（書写）とはならずに、「書写」となっているようです。このように種目名をみただけでは、教科全体を対象としているのか、教科の一部を対象としているのか、分野なのか、科目なのかは一意に判別できる状況ではありません。
+
