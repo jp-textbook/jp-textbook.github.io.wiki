@@ -4,6 +4,32 @@
 
 例えば、2024年度に使用される教科書の種類は、『教科用図書検定申請受理種目』平成30年8月1日文部科学省告示第165号(平成元年6月9日文部省告示第89号の改正)[ 『教科用図書検定申請受理種目』平成30年8月1日文部科学省告示第165号(平成元年6月9日文部省告示第89号の改正)](https://www.mext.go.jp/a_menu/shotou/kyoukasho/kentei/1411318.htm)を見ればわかります。種目の具体例としては、「国語」、「書写」、「算数」、「社会（地理的分野）」「音楽（一般）」「音楽（器楽合奏）」「数学A」「自動車工学」「電子機械」「地図」などがあります。
 
+## 小学校の教科書の種目
 
+現行の学習指導要領（[平成29～31年　告示](https://w3id.org/jp-cos/period/H29toH31)）に対応した
+小学校の教科書の種目を挙げて紹介したいと思います。
 
+小学校の教科書は、「教科」全体を対象といしているものが大部分です。
+
+表1: 小学校の教科書の種目
+
+種目名 | 対象とする学習指導要領LODの教科か科目URI | 説明
+-- | -- | --
+[国語](https://w3id.org/jp-textbook/curriculum/小学校/2020/国語/国語) | https://w3id.org/jp-cos/Elementary/2017/国語 | 教科の大部分（国語のうち書写の内容以外）
+[書写](https://w3id.org/jp-textbook/curriculum/小学校/2020/国語/書写) | https://w3id.org/jp-cos/Elementary/2017/国語 | 教科の一部（国語のうち書写の内容）
+[社会](https://w3id.org/jp-textbook/curriculum/小学校/2020/社会/社会) | https://w3id.org/jp-cos/Elementary/2017/社会 | 教科の大部分（社会のうち地図に関する内容以外）
+[地図](https://w3id.org/jp-textbook/curriculum/小学校/2020/社会/地図) | https://w3id.org/jp-cos/Elementary/2017/社会 | 教科の一部（社会のうち地図に関する内容）
+[算数](https://w3id.org/jp-textbook/curriculum/小学校/2020/算数/算数) | https://w3id.org/jp-cos/Elementary/2017/算数 | 教科全体
+[理科](https://w3id.org/jp-textbook/curriculum/小学校/2020/理科/理科) | https://w3id.org/jp-cos/Elementary/2017/理科 | 教科全体
+[生活](https://w3id.org/jp-textbook/curriculum/小学校/2020/生活/生活) | https://w3id.org/jp-cos/Elementary/2017/生活 | 教科全体
+[音楽](https://w3id.org/jp-textbook/curriculum/小学校/2020/音楽/音楽) | https://w3id.org/jp-cos/Elementary/2017/音楽 | 教科全体
+[図画工作](https://w3id.org/jp-textbook/curriculum/小学校/2020/図画工作/図画工作) | https://w3id.org/jp-cos/Elementary/2017/図画工作 | 教科全体
+[家庭](https://w3id.org/jp-textbook/curriculum/小学校/2020/家庭/家庭) | https://w3id.org/jp-cos/Elementary/2017/家庭 | 教科全体
+[保健](https://w3id.org/jp-textbook/curriculum/小学校/2020/体育/保険) | https://w3id.org/jp-cos/Elementary/2017/体育 | 教科の一部（体育のうち保健に関する内容）
+[英語](https://w3id.org/jp-textbook/curriculum/小学校/2020/外国語/英語) | https://w3id.org/jp-cos/Elementary/2017/外国語/英語 | 科目全体
+[道徳](https://w3id.org/jp-textbook/curriculum/小学校/2020/道徳/道徳) | https://w3id.org/jp-cos/Elementary/2017/道徳 | 教科全体
+
+表1をみるとわかるように、算数、理科、音楽などは教科全体を対象としていて、教科名と同じ名が種目名にも使われています。
+しかし、書写や地図や保険のように、教科の一部を対象としていて、教科名とは異なる種目もあります。
+また、英語のように、教科ではなく教科の下位階層にあたる科目を対象としている種目もあります。
 
