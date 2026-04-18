@@ -127,6 +127,32 @@ select count(*) where {
 } 
 ```
 
+### 現行の学習指導要領に対応した教科書一覧を出力する
+
+```ttl
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX textbook: <https://w3id.org/jp-textbook/>
+PREFIX schema: <http://schema.org/>
+
+SELECT ?s ?title ?publisher ?subject (GROUP_CONCAT(?grade; SEPARATOR=", ") AS ?grades)
+WHERE {
+  ?s a textbook:Textbook .
+  ?s schema:publisher ?publisher .
+  ?s schema:name ?title .
+  ?s textbook:subject ?subject .
+  ?s textbook:curriculum ?curriculum .
+  FILTER(
+    ?curriculum IN (
+      <https://w3id.org/jp-textbook/curriculum/小学校/2020>,
+      <https://w3id.org/jp-textbook/curriculum/中学校/2021>,
+      <https://w3id.org/jp-textbook/curriculum/高等学校/2022>
+    )
+  )
+  OPTIONAL { ?s textbook:grade ?grade . }
+}
+GROUP BY ?s ?title ?publisher ?subject
+```
+
 ### 使用年度が2024年度の小学校の教科書のタイトル数を抽出する
 
 ```sparql
