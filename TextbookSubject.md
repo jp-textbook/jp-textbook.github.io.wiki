@@ -78,7 +78,7 @@
 
 表3 高等学校の教科書の種目のうち同一名の「科目名」がないもの
 
-種目名3 | 対象とする学習指導要領LODの教科か科目URI2 | 説明
+種目名 | 対象とする学習指導要領LODの教科か科目URI2 | 説明
 -- | -- | --
 [地図](https://w3id.org/jp-textbook/curriculum/高等学校/2022/地理歴史/地図) | https://w3id.org/jp-cos/UpperSecondary/2018/地理歴史 | 教科の一部（地理歴史の地図に関する内容）
 [保健体育](https://w3id.org/jp-textbook/curriculum/高等学校/2022/保健体育/保健体育) | https://w3id.org/jp-cos/UpperSecondary/2018/保健体育 | 教科全体（保健体育という科目はない、「体育」「保健」はある）
