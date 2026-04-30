@@ -25,12 +25,12 @@
 [音楽](https://w3id.org/jp-textbook/curriculum/小学校/2020/音楽/音楽) | https://w3id.org/jp-cos/Elementary/2017/音楽 | 教科全体
 [図画工作](https://w3id.org/jp-textbook/curriculum/小学校/2020/図画工作/図画工作) | https://w3id.org/jp-cos/Elementary/2017/図画工作 | 教科全体
 [家庭](https://w3id.org/jp-textbook/curriculum/小学校/2020/家庭/家庭) | https://w3id.org/jp-cos/Elementary/2017/家庭 | 教科全体
-[保健](https://w3id.org/jp-textbook/curriculum/小学校/2020/体育/保険) | https://w3id.org/jp-cos/Elementary/2017/体育 | 教科の一部（体育のうち保健に関する内容）
+[保健](https://w3id.org/jp-textbook/curriculum/小学校/2020/体育/保健) | https://w3id.org/jp-cos/Elementary/2017/体育 | 教科の一部（体育のうち保健に関する内容）
 [英語](https://w3id.org/jp-textbook/curriculum/小学校/2020/外国語/英語) | https://w3id.org/jp-cos/Elementary/2017/外国語/英語 | 科目全体
 [道徳](https://w3id.org/jp-textbook/curriculum/小学校/2020/道徳/道徳) | https://w3id.org/jp-cos/Elementary/2017/道徳 | 教科全体
 
 表1をみるとわかるように、算数、理科、音楽などは教科全体を対象としていて、教科名と同じ名が種目名にも使われています。種目の「国語」は例外的で、書写以外の部分を対象としているが教科名とおなじ種目名となっています。
-また、書写や地図や保険のように、教科の一部を対象としていて、教科名とは異なる種目もあります。
+また、書写や地図や保健のように、教科の一部を対象としていて、教科名とは異なる種目もあります。
 英語のように、教科ではなく教科の下位階層にあたる科目を対象としている種目もあります。
 
 ## 中学校の教科書の種目
