@@ -122,7 +122,7 @@ SELECT * WHERE {
 ### 教科書のタイトル数を抽出する
 
 ```sparql
-select count(*) where { 
+select (count(*) as ?count) where { 
 ?s a <https://w3id.org/jp-textbook/Textbook>
 } 
 ```
