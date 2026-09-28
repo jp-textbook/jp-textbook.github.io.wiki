@@ -156,12 +156,15 @@ GROUP BY ?s ?title ?publisher ?subject
 ### 使用年度が2024年度の小学校の教科書のタイトル数を抽出する
 
 ```sparql
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX t: <https://w3id.org/jp-textbook/>
 PREFIX nier: <http://dl.nier.go.jp/library/vocab/>
-select count(*) where { 
-?s a <https://w3id.org/jp-textbook/Textbook>.
-?s t:school <https://w3id.org/jp-textbook/school/小学校>.
-?s t:usageYear "2024"^^xsd:gYear.
+
+SELECT (COUNT(*) AS ?count)
+WHERE {
+  ?s a <https://w3id.org/jp-textbook/Textbook> .
+  ?s t:school <https://w3id.org/jp-textbook/school/小学校> .
+  ?s t:usageYear "2024"^^xsd:gYear .
 }
 ```
 
