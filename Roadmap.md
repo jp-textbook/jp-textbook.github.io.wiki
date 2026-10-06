@@ -42,6 +42,7 @@ Link | PDF数 | 共通教科 | 専門教科 | [教科書](https://jp-textbook.gi
 [中学校（令和5年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00088.html) | 133 | - | - | :white_check_mark:公開済 | :white_check_mark:公開済 | :white_check_mark:公開済 | :white_check_mark:公開済
 [中学校（令和2年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00013.html) | 1 | - | - | :white_check_mark:公開済 | :white_check_mark:公開済 | :white_check_mark:公開済 | :white_check_mark:公開済
 [中学校（令和元年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00001.html) | 132 | - | - | :white_check_mark:公開済 | :white_check_mark:公開済 | :white_check_mark:公開済 | :white_check_mark:公開済
+[高等学校（令和7年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00114.html) | ? | ? | ? | 2027年8月ごろ予定 | 未定 | 未定 | 未定
 [高等学校（令和6年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00100.html) | 253 | 236 | 17 | :white_check_mark:公開済 | :white_check_mark:公開済 | :white_check_mark:公開済 | 未定
 [高等学校（令和5年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00098.html) | 1 | 1 | 0 | :white_check_mark:公開済 | :white_check_mark:公開済 | :white_check_mark:公開済 | :white_check_mark:公開済
 [高等学校（令和4年度検定）](https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/mext_00060.html) | 76 | 45 | 31 | :white_check_mark:公開済 | :white_check_mark:公開済 | :white_check_mark:公開済 | :white_check_mark:公開済
